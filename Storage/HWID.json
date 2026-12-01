@@ -1,20 +1,5 @@
 {
-  "banned_hwids": {
-    "f1a4927a203320d4ea0a9d8b553d3e04a2e7ac6211d4c686a1f0457f545a6491": {
-      "username": "?",
-      "displayName": "?",
-      "userId": 0,
-      "bannedAt": 1796090290,
-      "reason": "Banned by admin",
-      "status": "banned",
-      "hitCount": 0,
-      "lastSeen": 1796090290,
-      "linkedHwids": [],
-      "accounts": {},
-      "unbannedAt": 1796094325,
-      "rebannedAt": 1796094509
-    }
-  },
+  "banned_hwids": {},
   "violations": {
     "e022c8c1450ac6c8f0b4070535e7bb2dfef71104a09ab6957c671fdb372f9c8f": {
       "username": "SchoolDatabase",
@@ -47,6 +32,20 @@
       },
       "unbannedAt": 1793601768,
       "rebannedAt": 1793601732
+    },
+    "f1a4927a203320d4ea0a9d8b553d3e04a2e7ac6211d4c686a1f0457f545a6491": {
+      "username": "?",
+      "displayName": "?",
+      "userId": 0,
+      "bannedAt": 1796090290,
+      "reason": "Banned by admin",
+      "status": "unbanned",
+      "hitCount": 0,
+      "lastSeen": 1796090290,
+      "linkedHwids": [],
+      "accounts": {},
+      "unbannedAt": 1796094518,
+      "rebannedAt": 1796094509
     }
   },
   "linkedHwids": {
