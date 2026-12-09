@@ -1,5 +1,18 @@
 {
-  "banned_hwids": {},
+  "banned_hwids": {
+    "d9b11008d9cc2c9382e8379be330f2a9fcad1f21bf95c34eda1818b43e144291": {
+      "username": "?",
+      "displayName": "?",
+      "userId": 0,
+      "bannedAt": 1796788750,
+      "reason": "Banned by admin",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1796788750,
+      "linkedHwids": [],
+      "accounts": {}
+    }
+  },
   "violations": {
     "e022c8c1450ac6c8f0b4070535e7bb2dfef71104a09ab6957c671fdb372f9c8f": {
       "username": "SchoolDatabase",
