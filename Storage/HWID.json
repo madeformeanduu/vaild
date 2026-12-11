@@ -11,18 +11,6 @@
       "lastSeen": 1796788750,
       "linkedHwids": [],
       "accounts": {}
-    },
-    "d9b11008d9cc2c9382e8379be\n330f2a9fcad1f21bf95c34eda1\n818b43e144291": {
-      "username": "?",
-      "displayName": "?",
-      "userId": 0,
-      "bannedAt": 1797032101,
-      "reason": "Banned by admin",
-      "status": "banned",
-      "hitCount": 0,
-      "lastSeen": 1797032101,
-      "linkedHwids": [],
-      "accounts": {}
     }
   },
   "violations": {
@@ -71,6 +59,19 @@
       "accounts": {},
       "unbannedAt": 1796792886,
       "rebannedAt": 1796792846
+    },
+    "d9b11008d9cc2c9382e8379be\n330f2a9fcad1f21bf95c34eda1\n818b43e144291": {
+      "username": "?",
+      "displayName": "?",
+      "userId": 0,
+      "bannedAt": 1797032101,
+      "reason": "Banned by admin",
+      "status": "unbanned",
+      "hitCount": 0,
+      "lastSeen": 1797032101,
+      "linkedHwids": [],
+      "accounts": {},
+      "unbannedAt": 1797032105
     }
   },
   "linkedHwids": {
