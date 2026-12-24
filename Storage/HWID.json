@@ -1,5 +1,31 @@
 {
-  "banned_hwids": {},
+  "banned_hwids": {
+    "f1a4927a203320d4ea0a9d8b553d3e04a2e7ac6211d4c686a1f0457f545a6491": {
+      "username": "LayAJew",
+      "displayName": "LayAJew",
+      "userId": 9790909462,
+      "bannedAt": 1798072613,
+      "reason": "Tampering: req hooked",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798072613,
+      "linkedHwids": [],
+      "accounts": {
+        "9790909462": {
+          "username": "LayAJew",
+          "displayName": "LayAJew",
+          "userId": 9790909462,
+          "firstSeen": 1798072613,
+          "lastSeen": 1798072613,
+          "hits": 0,
+          "executors": [
+            "Real"
+          ],
+          "games": []
+        }
+      }
+    }
+  },
   "violations": {
     "e022c8c1450ac6c8f0b4070535e7bb2dfef71104a09ab6957c671fdb372f9c8f": {
       "username": "SchoolDatabase",
