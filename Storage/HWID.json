@@ -1,33 +1,5 @@
 {
-  "banned_hwids": {
-    "f1a4927a203320d4ea0a9d8b553d3e04a2e7ac6211d4c686a1f0457f545a6491": {
-      "username": "LayAJew",
-      "displayName": "LayAJew",
-      "userId": 9790909462,
-      "bannedAt": 1798073297,
-      "reason": "Banned by admin",
-      "status": "banned",
-      "hitCount": 0,
-      "lastSeen": 1798073297,
-      "linkedHwids": [],
-      "accounts": {
-        "9790909462": {
-          "username": "LayAJew",
-          "displayName": "LayAJew",
-          "userId": 9790909462,
-          "firstSeen": 1798073297,
-          "lastSeen": 1798073297,
-          "hits": 0,
-          "executors": [
-            "Real"
-          ],
-          "games": []
-        }
-      },
-      "unbannedAt": 1798073688,
-      "rebannedAt": 1798073725
-    }
-  },
+  "banned_hwids": {},
   "violations": {
     "e022c8c1450ac6c8f0b4070535e7bb2dfef71104a09ab6957c671fdb372f9c8f": {
       "username": "SchoolDatabase",
@@ -86,6 +58,33 @@
       "linkedHwids": [],
       "accounts": {},
       "unbannedAt": 1797048646
+    },
+    "f1a4927a203320d4ea0a9d8b553d3e04a2e7ac6211d4c686a1f0457f545a6491": {
+      "username": "LayAJew",
+      "displayName": "LayAJew",
+      "userId": 9790909462,
+      "bannedAt": 1798073297,
+      "reason": "Banned by admin",
+      "status": "unbanned",
+      "hitCount": 0,
+      "lastSeen": 1798073297,
+      "linkedHwids": [],
+      "accounts": {
+        "9790909462": {
+          "username": "LayAJew",
+          "displayName": "LayAJew",
+          "userId": 9790909462,
+          "firstSeen": 1798073297,
+          "lastSeen": 1798073297,
+          "hits": 0,
+          "executors": [
+            "Real"
+          ],
+          "games": []
+        }
+      },
+      "unbannedAt": 1798073809,
+      "rebannedAt": 1798073725
     }
   },
   "linkedHwids": {
