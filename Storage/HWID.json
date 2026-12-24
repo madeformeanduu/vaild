@@ -1,5 +1,31 @@
 {
-  "banned_hwids": {},
+  "banned_hwids": {
+    "b0dac35d31fcb9d9d784fa6b35b451cccbd792f746fc2bd603f20792775842e0": {
+      "username": "gbrght9",
+      "displayName": "gbrght9",
+      "userId": 12189830075,
+      "bannedAt": 1798084469,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798084469,
+      "linkedHwids": [],
+      "accounts": {
+        "12189830075": {
+          "username": "gbrght9",
+          "displayName": "gbrght9",
+          "userId": 12189830075,
+          "firstSeen": 1798084469,
+          "lastSeen": 1798084469,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
+    }
+  },
   "violations": {
     "e022c8c1450ac6c8f0b4070535e7bb2dfef71104a09ab6957c671fdb372f9c8f": {
       "username": "SchoolDatabase",
@@ -86,7 +112,16 @@
         }
       },
       "unbannedAt": 1798075452
-    }
+    },
+    "b0dac35d31fcb9d9d784fa6b35b451cccbd792f746fc2bd603f20792775842e0": [
+      {
+        "at": 1798084469,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 12189830075,
+        "username": "gbrght9"
+      }
+    ]
   },
   "linkedHwids": {
     "5513398112": [
@@ -94,6 +129,9 @@
     ],
     "9790909462": [
       "f1a4927a203320d4ea0a9d8b553d3e04a2e7ac6211d4c686a1f0457f545a6491"
+    ],
+    "12189830075": [
+      "b0dac35d31fcb9d9d784fa6b35b451cccbd792f746fc2bd603f20792775842e0"
     ]
   }
 }
