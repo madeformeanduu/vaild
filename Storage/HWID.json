@@ -9,7 +9,9 @@
       "status": "banned",
       "hitCount": 0,
       "lastSeen": 1798074423,
-      "linkedHwids": [],
+      "linkedHwids": [
+        "f1a4927a203320d4ea0a9d8b553d3e04a2e7ac6211d4c686a1f0457f545a6491"
+      ],
       "accounts": {
         "9790909462": {
           "username": "LayAJew",
@@ -112,6 +114,13 @@
         },
         "unbannedAt": 1798073809,
         "rebannedAt": 1798073725
+      },
+      {
+        "at": 1798074423,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 9790909462,
+        "username": "LayAJew"
       },
       {
         "at": 1798074423,
