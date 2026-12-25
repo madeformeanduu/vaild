@@ -24,6 +24,31 @@
           "games": []
         }
       }
+    },
+    "9c1f342cefda62f2ad6cf9ae0173debaca23b2f96bd696180dda2d16eefa1d28": {
+      "username": "boy1212245",
+      "displayName": "boy1212245",
+      "userId": 7682206227,
+      "bannedAt": 1798178910,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798178910,
+      "linkedHwids": [],
+      "accounts": {
+        "7682206227": {
+          "username": "boy1212245",
+          "displayName": "boy1212245",
+          "userId": 7682206227,
+          "firstSeen": 1798178910,
+          "lastSeen": 1798178910,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -121,6 +146,15 @@
         "userId": 12189830075,
         "username": "gbrght9"
       }
+    ],
+    "9c1f342cefda62f2ad6cf9ae0173debaca23b2f96bd696180dda2d16eefa1d28": [
+      {
+        "at": 1798178910,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 7682206227,
+        "username": "boy1212245"
+      }
     ]
   },
   "linkedHwids": {
@@ -132,6 +166,9 @@
     ],
     "12189830075": [
       "b0dac35d31fcb9d9d784fa6b35b451cccbd792f746fc2bd603f20792775842e0"
+    ],
+    "7682206227": [
+      "9c1f342cefda62f2ad6cf9ae0173debaca23b2f96bd696180dda2d16eefa1d28"
     ]
   }
 }
