@@ -34,7 +34,9 @@
       "status": "banned",
       "hitCount": 0,
       "lastSeen": 1798178910,
-      "linkedHwids": [],
+      "linkedHwids": [
+        "9c1f342cefda62f2ad6cf9ae0173debaca23b2f96bd696180dda2d16eefa1d28"
+      ],
       "accounts": {
         "7682206227": {
           "username": "boy1212245",
@@ -148,6 +150,13 @@
       }
     ],
     "9c1f342cefda62f2ad6cf9ae0173debaca23b2f96bd696180dda2d16eefa1d28": [
+      {
+        "at": 1798178910,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 7682206227,
+        "username": "boy1212245"
+      },
       {
         "at": 1798178910,
         "reason": "Tampering: Tampering",
