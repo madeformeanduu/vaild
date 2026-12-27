@@ -103,6 +103,31 @@
           "games": []
         }
       }
+    },
+    "77b594dada6c9c82bddcca7bcf82d90c4f9dfd65f3ef3947b897ba075cec469d": {
+      "username": "vtlkttk0",
+      "displayName": "vtlkttk0",
+      "userId": 12312382835,
+      "bannedAt": 1798347631,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798347631,
+      "linkedHwids": [],
+      "accounts": {
+        "12312382835": {
+          "username": "vtlkttk0",
+          "displayName": "vtlkttk0",
+          "userId": 12312382835,
+          "firstSeen": 1798347631,
+          "lastSeen": 1798347631,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -241,6 +266,15 @@
         "userId": 10050148238,
         "username": "roblox_user_10050148238"
       }
+    ],
+    "77b594dada6c9c82bddcca7bcf82d90c4f9dfd65f3ef3947b897ba075cec469d": [
+      {
+        "at": 1798347631,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 12312382835,
+        "username": "vtlkttk0"
+      }
     ]
   },
   "linkedHwids": {
@@ -261,6 +295,9 @@
     ],
     "10050148238": [
       "b7aac9b3876e3f67d81e4ba4a5cc31cffb249421274147dc245ee2daaf7843c0"
+    ],
+    "12312382835": [
+      "77b594dada6c9c82bddcca7bcf82d90c4f9dfd65f3ef3947b897ba075cec469d"
     ]
   }
 }
