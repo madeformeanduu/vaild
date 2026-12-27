@@ -51,6 +51,31 @@
           "games": []
         }
       }
+    },
+    "0bd1f2725a1a7c51c1cd2e8b7f9b3fef0e5a9c753ee84bea708eefbee6832fbd": {
+      "username": "elmen64tt",
+      "displayName": "elmen64tt",
+      "userId": 5550319793,
+      "bannedAt": 1798342682,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798342682,
+      "linkedHwids": [],
+      "accounts": {
+        "5550319793": {
+          "username": "elmen64tt",
+          "displayName": "elmen64tt",
+          "userId": 5550319793,
+          "firstSeen": 1798342682,
+          "lastSeen": 1798342682,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -164,6 +189,15 @@
         "userId": 7682206227,
         "username": "boy1212245"
       }
+    ],
+    "0bd1f2725a1a7c51c1cd2e8b7f9b3fef0e5a9c753ee84bea708eefbee6832fbd": [
+      {
+        "at": 1798342682,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 5550319793,
+        "username": "elmen64tt"
+      }
     ]
   },
   "linkedHwids": {
@@ -178,6 +212,9 @@
     ],
     "7682206227": [
       "9c1f342cefda62f2ad6cf9ae0173debaca23b2f96bd696180dda2d16eefa1d28"
+    ],
+    "5550319793": [
+      "0bd1f2725a1a7c51c1cd2e8b7f9b3fef0e5a9c753ee84bea708eefbee6832fbd"
     ]
   }
 }
