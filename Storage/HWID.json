@@ -178,6 +178,31 @@
           "games": []
         }
       }
+    },
+    "acb0223da278c9546ccd23bc9d42abe6bd6712f50b19aa889e64f5ad86cbfc27": {
+      "username": "cjhermo_tito",
+      "displayName": "cjhermo_tito",
+      "userId": 11368885826,
+      "bannedAt": 1798358008,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798358008,
+      "linkedHwids": [],
+      "accounts": {
+        "11368885826": {
+          "username": "cjhermo_tito",
+          "displayName": "cjhermo_tito",
+          "userId": 11368885826,
+          "firstSeen": 1798358008,
+          "lastSeen": 1798358008,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -343,6 +368,15 @@
         "userId": 7341578003,
         "username": "porui81"
       }
+    ],
+    "acb0223da278c9546ccd23bc9d42abe6bd6712f50b19aa889e64f5ad86cbfc27": [
+      {
+        "at": 1798358008,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 11368885826,
+        "username": "cjhermo_tito"
+      }
     ]
   },
   "linkedHwids": {
@@ -372,6 +406,9 @@
     ],
     "7341578003": [
       "b8cb78b3a47b7b608120b4d625a1aa8b73db3377f3e4674356f65083d445b7c5"
+    ],
+    "11368885826": [
+      "acb0223da278c9546ccd23bc9d42abe6bd6712f50b19aa889e64f5ad86cbfc27"
     ]
   }
 }
