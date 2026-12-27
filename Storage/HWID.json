@@ -128,6 +128,31 @@
           "games": []
         }
       }
+    },
+    "dc4c1df302297fe4dcb27c88c307d7c85071891a1ef6c293d31416e8675a26d1": {
+      "username": "blah_blah9873",
+      "displayName": "blah_blah9873",
+      "userId": 12302764568,
+      "bannedAt": 1798349314,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798349314,
+      "linkedHwids": [],
+      "accounts": {
+        "12302764568": {
+          "username": "blah_blah9873",
+          "displayName": "blah_blah9873",
+          "userId": 12302764568,
+          "firstSeen": 1798349314,
+          "lastSeen": 1798349314,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -275,6 +300,15 @@
         "userId": 12312382835,
         "username": "vtlkttk0"
       }
+    ],
+    "dc4c1df302297fe4dcb27c88c307d7c85071891a1ef6c293d31416e8675a26d1": [
+      {
+        "at": 1798349314,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 12302764568,
+        "username": "blah_blah9873"
+      }
     ]
   },
   "linkedHwids": {
@@ -298,6 +332,9 @@
     ],
     "12312382835": [
       "77b594dada6c9c82bddcca7bcf82d90c4f9dfd65f3ef3947b897ba075cec469d"
+    ],
+    "12302764568": [
+      "dc4c1df302297fe4dcb27c88c307d7c85071891a1ef6c293d31416e8675a26d1"
     ]
   }
 }
