@@ -78,6 +78,31 @@
           "games": []
         }
       }
+    },
+    "b7aac9b3876e3f67d81e4ba4a5cc31cffb249421274147dc245ee2daaf7843c0": {
+      "username": "roblox_user_10050148238",
+      "displayName": "roblox_user_10050148238",
+      "userId": 10050148238,
+      "bannedAt": 1798342888,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798342888,
+      "linkedHwids": [],
+      "accounts": {
+        "10050148238": {
+          "username": "roblox_user_10050148238",
+          "displayName": "roblox_user_10050148238",
+          "userId": 10050148238,
+          "firstSeen": 1798342888,
+          "lastSeen": 1798342888,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -207,6 +232,15 @@
         "userId": 5550319793,
         "username": "elmen64tt"
       }
+    ],
+    "b7aac9b3876e3f67d81e4ba4a5cc31cffb249421274147dc245ee2daaf7843c0": [
+      {
+        "at": 1798342888,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 10050148238,
+        "username": "roblox_user_10050148238"
+      }
     ]
   },
   "linkedHwids": {
@@ -224,6 +258,9 @@
     ],
     "5550319793": [
       "0bd1f2725a1a7c51c1cd2e8b7f9b3fef0e5a9c753ee84bea708eefbee6832fbd"
+    ],
+    "10050148238": [
+      "b7aac9b3876e3f67d81e4ba4a5cc31cffb249421274147dc245ee2daaf7843c0"
     ]
   }
 }
