@@ -153,6 +153,31 @@
           "games": []
         }
       }
+    },
+    "b8cb78b3a47b7b608120b4d625a1aa8b73db3377f3e4674356f65083d445b7c5": {
+      "username": "porui81",
+      "displayName": "porui81",
+      "userId": 7341578003,
+      "bannedAt": 1798354940,
+      "reason": "Tampering: Tampering",
+      "status": "banned",
+      "hitCount": 0,
+      "lastSeen": 1798354940,
+      "linkedHwids": [],
+      "accounts": {
+        "7341578003": {
+          "username": "porui81",
+          "displayName": "porui81",
+          "userId": 7341578003,
+          "firstSeen": 1798354940,
+          "lastSeen": 1798354940,
+          "hits": 0,
+          "executors": [
+            "Delta"
+          ],
+          "games": []
+        }
+      }
     }
   },
   "violations": {
@@ -309,6 +334,15 @@
         "userId": 12302764568,
         "username": "blah_blah9873"
       }
+    ],
+    "b8cb78b3a47b7b608120b4d625a1aa8b73db3377f3e4674356f65083d445b7c5": [
+      {
+        "at": 1798354940,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 7341578003,
+        "username": "porui81"
+      }
     ]
   },
   "linkedHwids": {
@@ -335,6 +369,9 @@
     ],
     "12302764568": [
       "dc4c1df302297fe4dcb27c88c307d7c85071891a1ef6c293d31416e8675a26d1"
+    ],
+    "7341578003": [
+      "b8cb78b3a47b7b608120b4d625a1aa8b73db3377f3e4674356f65083d445b7c5"
     ]
   }
 }
