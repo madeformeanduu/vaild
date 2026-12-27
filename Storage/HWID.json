@@ -61,7 +61,9 @@
       "status": "banned",
       "hitCount": 0,
       "lastSeen": 1798342682,
-      "linkedHwids": [],
+      "linkedHwids": [
+        "0bd1f2725a1a7c51c1cd2e8b7f9b3fef0e5a9c753ee84bea708eefbee6832fbd"
+      ],
       "accounts": {
         "5550319793": {
           "username": "elmen64tt",
@@ -191,6 +193,13 @@
       }
     ],
     "0bd1f2725a1a7c51c1cd2e8b7f9b3fef0e5a9c753ee84bea708eefbee6832fbd": [
+      {
+        "at": 1798342682,
+        "reason": "Tampering: Tampering",
+        "by": "antitamper",
+        "userId": 5550319793,
+        "username": "elmen64tt"
+      },
       {
         "at": 1798342682,
         "reason": "Tampering: Tampering",
